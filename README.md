@@ -4,6 +4,9 @@ A small WPF puzzle game where your goal is to **trap the sheep** before it escap
 
 > This is a **basic version** of the game, focused on the core trap-the-sheep mechanic.
 
+## 📸 Preview
+<img width="580" height="557" alt="image" src="https://github.com/user-attachments/assets/a83caca3-bc6a-49cc-86e4-821a610b56d7" />
+
 
 ## In This Version (0.0)
 
