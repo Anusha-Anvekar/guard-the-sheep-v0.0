@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "GuardTheSheep.WPF/1.0.0": {
+        "dependencies": {
+          "GuardTheSheep.Application": "1.0.0",
+          "GuardTheSheep.Domain": "1.0.0"
+        },
+        "runtime": {
+          "GuardTheSheep.WPF.dll": {}
+        }
+      },
+      "GuardTheSheep.Application/1.0.0": {
+        "dependencies": {
+          "GuardTheSheep.Domain": "1.0.0"
+        },
+        "runtime": {
+          "GuardTheSheep.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "GuardTheSheep.Domain/1.0.0": {
+        "runtime": {
+          "GuardTheSheep.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GuardTheSheep.WPF/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GuardTheSheep.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GuardTheSheep.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

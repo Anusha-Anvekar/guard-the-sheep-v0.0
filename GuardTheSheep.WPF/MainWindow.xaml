@@ -1,0 +1,10 @@
+﻿<Window x:Class="GuardTheSheep.WPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Guard The Sheep" Height="600" Width="600">
+    <DockPanel>
+        <Button DockPanel.Dock="Bottom" Content="New Game" Click="NewGame_Click"
+                Background="Yellow" Padding="10,8" Margin="8"/>
+        <UniformGrid x:Name="BoardGrid" Margin="8"/>
+    </DockPanel>
+</Window>

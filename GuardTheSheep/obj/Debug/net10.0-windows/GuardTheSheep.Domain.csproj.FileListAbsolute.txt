@@ -1,0 +1,15 @@
+D:\Trainings\LLD\GuardTheSheep\obj\Debug\net10.0-windows\MainWindow.g.cs
+D:\Trainings\LLD\GuardTheSheep\obj\Debug\net10.0-windows\App.g.cs
+D:\Trainings\LLD\GuardTheSheep\obj\Debug\net10.0-windows\GuardTheSheep.Domain_MarkupCompile.cache
+D:\Trainings\LLD\GuardTheSheep\obj\Debug\net10.0-windows\GuardTheSheep.Domain_MarkupCompile.lref
+D:\Trainings\LLD\Game\GuardTheSheep\bin\Debug\net10.0-windows\GuardTheSheep.Domain.deps.json
+D:\Trainings\LLD\Game\GuardTheSheep\bin\Debug\net10.0-windows\GuardTheSheep.Domain.dll
+D:\Trainings\LLD\Game\GuardTheSheep\bin\Debug\net10.0-windows\GuardTheSheep.Domain.pdb
+D:\Trainings\LLD\Game\GuardTheSheep\obj\Debug\net10.0-windows\GuardTheSheep.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Trainings\LLD\Game\GuardTheSheep\obj\Debug\net10.0-windows\GuardTheSheep.Domain.AssemblyInfoInputs.cache
+D:\Trainings\LLD\Game\GuardTheSheep\obj\Debug\net10.0-windows\GuardTheSheep.Domain.AssemblyInfo.cs
+D:\Trainings\LLD\Game\GuardTheSheep\obj\Debug\net10.0-windows\GuardTheSheep.Domain.csproj.CoreCompileInputs.cache
+D:\Trainings\LLD\Game\GuardTheSheep\obj\Debug\net10.0-windows\GuardTheSheep.Domain.dll
+D:\Trainings\LLD\Game\GuardTheSheep\obj\Debug\net10.0-windows\refint\GuardTheSheep.Domain.dll
+D:\Trainings\LLD\Game\GuardTheSheep\obj\Debug\net10.0-windows\GuardTheSheep.Domain.pdb
+D:\Trainings\LLD\Game\GuardTheSheep\obj\Debug\net10.0-windows\ref\GuardTheSheep.Domain.dll

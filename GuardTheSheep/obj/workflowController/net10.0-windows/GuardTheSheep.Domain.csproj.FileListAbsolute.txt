@@ -1,0 +1,11 @@
+D:\Trainings\LLD\Game\GuardTheSheep\bin\workflowController\net10.0-windows\GuardTheSheep.Domain.deps.json
+D:\Trainings\LLD\Game\GuardTheSheep\bin\workflowController\net10.0-windows\GuardTheSheep.Domain.dll
+D:\Trainings\LLD\Game\GuardTheSheep\bin\workflowController\net10.0-windows\GuardTheSheep.Domain.pdb
+D:\Trainings\LLD\Game\GuardTheSheep\obj\workflowController\net10.0-windows\GuardTheSheep.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Trainings\LLD\Game\GuardTheSheep\obj\workflowController\net10.0-windows\GuardTheSheep.Domain.AssemblyInfoInputs.cache
+D:\Trainings\LLD\Game\GuardTheSheep\obj\workflowController\net10.0-windows\GuardTheSheep.Domain.AssemblyInfo.cs
+D:\Trainings\LLD\Game\GuardTheSheep\obj\workflowController\net10.0-windows\GuardTheSheep.Domain.csproj.CoreCompileInputs.cache
+D:\Trainings\LLD\Game\GuardTheSheep\obj\workflowController\net10.0-windows\GuardTheSheep.Domain.dll
+D:\Trainings\LLD\Game\GuardTheSheep\obj\workflowController\net10.0-windows\refint\GuardTheSheep.Domain.dll
+D:\Trainings\LLD\Game\GuardTheSheep\obj\workflowController\net10.0-windows\GuardTheSheep.Domain.pdb
+D:\Trainings\LLD\Game\GuardTheSheep\obj\workflowController\net10.0-windows\ref\GuardTheSheep.Domain.dll

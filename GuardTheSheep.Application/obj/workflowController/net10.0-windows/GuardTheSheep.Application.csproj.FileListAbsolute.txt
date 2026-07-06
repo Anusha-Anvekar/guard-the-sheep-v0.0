@@ -1,0 +1,15 @@
+D:\Trainings\LLD\Game\GuardTheSheep.Application\obj\workflowController\net10.0-windows\GuardTheSheep.Application.csproj.AssemblyReference.cache
+D:\Trainings\LLD\Game\GuardTheSheep.Application\bin\workflowController\net10.0-windows\GuardTheSheep.Application.deps.json
+D:\Trainings\LLD\Game\GuardTheSheep.Application\bin\workflowController\net10.0-windows\GuardTheSheep.Application.dll
+D:\Trainings\LLD\Game\GuardTheSheep.Application\bin\workflowController\net10.0-windows\GuardTheSheep.Application.pdb
+D:\Trainings\LLD\Game\GuardTheSheep.Application\bin\workflowController\net10.0-windows\GuardTheSheep.Domain.dll
+D:\Trainings\LLD\Game\GuardTheSheep.Application\bin\workflowController\net10.0-windows\GuardTheSheep.Domain.pdb
+D:\Trainings\LLD\Game\GuardTheSheep.Application\obj\workflowController\net10.0-windows\GuardTheSheep.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Trainings\LLD\Game\GuardTheSheep.Application\obj\workflowController\net10.0-windows\GuardTheSheep.Application.AssemblyInfoInputs.cache
+D:\Trainings\LLD\Game\GuardTheSheep.Application\obj\workflowController\net10.0-windows\GuardTheSheep.Application.AssemblyInfo.cs
+D:\Trainings\LLD\Game\GuardTheSheep.Application\obj\workflowController\net10.0-windows\GuardTheSheep.Application.csproj.CoreCompileInputs.cache
+D:\Trainings\LLD\Game\GuardTheSheep.Application\obj\workflowController\net10.0-windows\GuardThe.F0F966EB.Up2Date
+D:\Trainings\LLD\Game\GuardTheSheep.Application\obj\workflowController\net10.0-windows\GuardTheSheep.Application.dll
+D:\Trainings\LLD\Game\GuardTheSheep.Application\obj\workflowController\net10.0-windows\refint\GuardTheSheep.Application.dll
+D:\Trainings\LLD\Game\GuardTheSheep.Application\obj\workflowController\net10.0-windows\GuardTheSheep.Application.pdb
+D:\Trainings\LLD\Game\GuardTheSheep.Application\obj\workflowController\net10.0-windows\ref\GuardTheSheep.Application.dll
